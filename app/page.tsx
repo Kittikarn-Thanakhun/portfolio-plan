@@ -15,6 +15,7 @@ const rounds: Round[] = [
           {
             name: "โครงการช้างเผือก",
             url: "https://admission.ku.ac.th/media/announcements/2025/10/15/69_TCAS1_White_Elephant_1.1.pdf",
+            note: "รายละเอียดโครงการอยู่ในหน้า 19 ของเอกสาร",
             status: "normal",
           },
           {
@@ -49,11 +50,29 @@ const rounds: Round[] = [
         name: "สถาบันเทคโนโลยีพระจอมเกล้าเจ้าคุณทหารลาดกระบัง",
         shortName: "สจล.",
         location: "ลาดกระบัง",
+        tcasUrl: "https://course.mytcas.com/programs/10160105220201A",
         programs: [
           {
             name: "โครงการรับนักศึกษาพิเศษ TCAS รอบ 1",
             url: "https://www.reg.kmitl.ac.th/TCAS_old/news/files/2569_1_news1_4068_2025_09_08-10-28-52_8daba.pdf",
             status: "normal",
+          },
+          {
+            name: "โครงการเรียนดี",
+            url: "https://www.reg.kmitl.ac.th/TCAS_old/news/files/2569_1_news1_4068_2025_09_08-10-28-52_8daba.pdf",
+            note: "อาจจะหมดสิทธิ์เพราะไม่ตรงเกณฑ์",
+            status: "maybe-ineligible",
+          },
+          {
+            name: "โครงการความสามารถพิเศษทางวิทยาศาสตร์",
+            url: "https://www.reg.kmitl.ac.th/TCAS_old/news/files/2569_1_news1_4068_2025_09_08-10-28-52_8daba.pdf",
+            status: "normal",
+          },
+          {
+            name: "โครงการนักพัฒนามืออาชีพ",
+            url: "https://www.reg.kmitl.ac.th/TCAS_old/news/files/2569_1_news1_4068_2025_09_08-10-28-52_8daba.pdf",
+            note: "อาจจะหมดสิทธิ์เพราะไม่ตรงเกณฑ์",
+            status: "maybe-ineligible",
           },
         ],
       },
@@ -73,8 +92,8 @@ const rounds: Round[] = [
           {
             name: "โครงการพัฒนาอัจฉริยภาพทางวิทยาศาสตร์สำหรับเด็กและเยาวชน",
             url: "https://admission.chula.ac.th/upload/adm_announce/file_245_1_2310.pdf",
-            note: "รายละเอียดหน้า 16 · อาจหมดสิทธิ์เพราะไม่ตรงเกณฑ์",
-            status: "maybe-ineligible",
+            note: "รายละเอียดหน้า 16",
+            status: "normal",
           },
         ],
       },
