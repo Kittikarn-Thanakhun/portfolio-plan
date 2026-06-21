@@ -53,11 +53,6 @@ const rounds: Round[] = [
         tcasUrl: "https://course.mytcas.com/programs/10160105220201A",
         programs: [
           {
-            name: "โครงการรับนักศึกษาพิเศษ TCAS รอบ 1",
-            url: "https://www.reg.kmitl.ac.th/TCAS_old/news/files/2569_1_news1_4068_2025_09_08-10-28-52_8daba.pdf",
-            status: "normal",
-          },
-          {
             name: "โครงการเรียนดี",
             url: "https://www.reg.kmitl.ac.th/TCAS_old/news/files/2569_1_news1_4068_2025_09_08-10-28-52_8daba.pdf",
             note: "อาจจะหมดสิทธิ์เพราะไม่ตรงเกณฑ์",
